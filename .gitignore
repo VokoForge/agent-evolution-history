@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+errors.log
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 飞书拉取缓存
+.feishu-cache/
